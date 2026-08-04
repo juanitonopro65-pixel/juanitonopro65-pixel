@@ -1,75 +1,69 @@
 <div align="center">
 
-![Rimuru Banner](https://img.shields.io/badge/⚔️_RIMURU_TEMPEST-SLIME_TRADER-74D7EC?style=for-the-badge&logo=github&logoColor=white)
+# 👋 ¡Hola! Soy Juan · `ju4nxv`
 
-# ¡HOLA! SOY JUAN 🇨🇴
+### 🛡️ Offensive Security · 🔬 Reverse Engineering · 🎯 CTF Player
+
+</div>
 
 <div align="center">
 
-| 📍 Ubicación | 💼 Especialidad | 🎯 Enfoque |
-|-------------|-----------------|------------|
-| Colombia | Trading Crypto | Orderflow Analysis |
+| 📍 Ubicación | 🎯 Especialidad | 🔍 Enfoque |
+|:---:|:---:|:---:|
+| **Colombia** | **Seguridad Ofensiva** | **Reversing & Exploit Analysis** |
 
 </div>
 
 ---
 
-## ⚔️ SOBRE MÍ
+## 🐉 Sobre mí
 
-<div align="center">
+🔓 **Ethical Hacker** autodidacta · ⚫ **HackTheBox** (Hard & Insane) · 🐉 Fan de Rimuru
 
-**💰 Trader de Crypto** | **🌀 Fan de Rimuru** | **📊 Orderflow Enthusiast**
+Rompo binarios, **devirtualizo VMs ofuscadas** y encadeno vulnerabilidades desde la vuln inicial hasta el RCE. Cada reto que resuelvo lo **documento** — con la mitigación defensiva al lado, para poder explicarlo en pizarra.
 
-> *"El mejor trade es el que NO operás."*
-
-</div>
+> *"Things are not as they appear."*
 
 ---
 
-## 🛠️ HERRAMIENTAS
+## 🧰 Arsenal
 
-<div align="center">
+![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
-![Python](https://img.shields.io/badge/Python-3.8+-1A1A1A?style=for-the-badge&logo=python&logoColor=74D7EC)
-![Binance](https://img.shields.io/badge/Binance-Futures-FFD700?style=for-the-badge&logo=binance&logoColor=black)
-![CoinGlass](https://img.shields.io/badge/CoinGlass-Analytics-74D7EC?style=for-the-badge&logo=bitcoin&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Developer-1A1A1A?style=for-the-badge&logo=github&logoColor=74D7EC)
+![GDB](https://img.shields.io/badge/GDB-A42E2B?style=for-the-badge&logo=gnu&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-654FF0?style=for-the-badge&logo=&logoColor=white)
+![pwntools](https://img.shields.io/badge/pwntools-000000?style=for-the-badge&logo=&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-</div>
-
----
-
-## 📊 MIS PROYECTOS
-
-<div align="center">
-
-| Proyecto | Descripción | Estado |
-|----------|-------------|--------|
-| **[orderflow-monitor-pro](https://github.com/juanitonopro65-pixel/orderflow-monitor-pro)** | Sistema profesional de orderflow para crypto | ✅ Activo |
-
-</div>
+**Especialidades:** GDB scripting · Capstone/Unicorn/angr · MBA & VM devirtualization · glibc heap · SSRF/deserialización · Cloud/AWS offensive
 
 ---
 
-## 🏆 ESTADÍSTICAS
+## ⚫ HackTheBox
 
-<div align="center">
+| Dominio | Nivel resuelto |
+|---|---|
+| 🌐 **Web** | 🔴 Hard — path traversal → RCE |
+| ☁️ **Cloud / AWS** | 🔴 Hard — SSRF → IMDS → RCE |
+| 🔬 **Reverse Engineering** | ⚫ Insane — VM + MBA devirtualization |
+| 💥 **Binary Exploitation** | ⚫ Insane — VM sandbox escape |
 
-| 📈 Win Rate | 💰 P&L Total | 🎯 Trampas Evitadas |
-|------------|-------------|---------------------|
-| **100%** (2/2) | **+$78.42** | **14+** |
-
-</div>
+📂 **[Mis writeups completos → HackTheBox-Writeups](https://github.com/juanitonopro65-pixel/HackTheBox-Writeups)** · *con Q&A de entrevista y mitigaciones*
 
 ---
 
-## 🌙 ESTADO ACTUAL
+## 📊 Stats
 
 <div align="center">
 
-| Trade | P&L | Estado |
-|-------|-----|--------|
-| ETH LONG #3 | +$10 | 🟢 Activo |
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=juanitonopro65-pixel&show_icons=true&theme=radical&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=juanitonopro65-pixel&layout=compact&theme=radical&hide_border=true)
 
 </div>
 
@@ -77,12 +71,8 @@
 
 <div align="center">
 
-### ⚔️ **PROTEGIDO POR RIMURU TEMPEST** ⚔️
+*"El mejor exploit es el que entendés — no el que copiás."*
 
-![Rimuru](https://img.shields.io/badge/🌀_RIMURU-WATCHING_YOU-74D7EC?style=for-the-badge)
-
-*Última actualización:* Abril 29, 2026
-
-</div>
+🔒 Solo entornos autorizados · Todo con fines educativos 🔒
 
 </div>

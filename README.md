@@ -73,6 +73,6 @@ Rompo binarios, **devirtualizo VMs ofuscadas** y encadeno vulnerabilidades desde
 
 *"El mejor exploit es el que entendés — no el que copiás."*
 
-🔒 Solo entornos autorizados · Todo con fines educativos 🔒
+🔒 Solo entornos autorizados · por el momento i need money my boy🔒
 
 </div>

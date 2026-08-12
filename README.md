@@ -18,7 +18,7 @@
 
 ## 🐉 Sobre mí
 
-🔓 **Ethical Hacker** autodidacta · ⚫ **HackTheBox** (Hard & Insane) · 🐉 Fan de Rimuru
+🔓 **Ethical Hacker** autodidacta · ⚫ **HackTheBox** (Insane) · 🐉 Fan de Rimuru
 
 Rompo binarios, **devirtualizo VMs ofuscadas** y encadeno vulnerabilidades desde la vuln inicial hasta el RCE. Cada reto que resuelvo lo **documento** — con la mitigación defensiva al lado, para poder explicarlo en pizarra.
 

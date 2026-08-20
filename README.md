@@ -32,23 +32,26 @@ attack, so I can explain it on a whiteboard rather than just replay it.
 
 ---
 
-## 🧰 Toolkit
+## 📄 Original research
 
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+**[WordPress escapes your values — not your array keys](https://github.com/juanitonopro65-pixel/HackTheBox-Writeups/blob/main/research-wordpress-array-keys.md)**
 
-![GDB](https://img.shields.io/badge/GDB-A42E2B?style=for-the-badge&logo=gnu&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-654FF0?style=for-the-badge&logo=&logoColor=white)
-![pwntools](https://img.shields.io/badge/pwntools-000000?style=for-the-badge&logo=&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+`wp_magic_quotes()` slash-escapes every superglobal on every request, which is
+why most "obvious" WordPress SQL injection is not actually exploitable. But
+`add_magic_quotes()` maps over **values only** — array keys arrive exactly as the
+attacker typed them.
 
-**Core skills:** GDB scripting (Python API) · Capstone / Unicorn / angr ·
-MBA & VM devirtualization · glibc 2.35 heap exploitation · SSRF & insecure
-deserialization · AWS offensive · fuzzing harnesses with ground-truth validation
+Measured on a live install, same character as key and value:
+
+```
+KEY   : a'b     hex 61 27 62        <- bare quote, nothing added
+VALUE : c\'d    hex 63 5c 27 64     <- backslash inserted
+```
+
+So `foreach ($_POST['f'] as $id => $v)` with `$id` in a query is injectable
+**even inside quotes** — the one case every scanner treats as safe. The writeup
+includes the detector and the four false-positive classes that cost me
+candidates before I encoded them.
 
 ---
 
@@ -59,6 +62,12 @@ deserialization · AWS offensive · fuzzing harnesses with ground-truth validati
 | 🖼️ **Image decoders** | 5 memory-corruption cases in triage at ZDI (IrfanView, GIMP) |
 | 🧪 **Method** | static triage with Capstone → Page Heap + `cdb` confirmation → minimal PoC with a byte-level diff |
 | 📏 **Rigor** | overflow boundaries confirmed by binary search, not estimated |
+| 🧰 **Tooling** | PE64 disassembly scoring, WordPress taint scanners validated against 32 ground-truth cases, custom Semgrep rules |
+
+**Core skills** — GDB scripting (Python API) · Capstone / Unicorn / angr ·
+VM devirtualization & Mixed Boolean Arithmetic · glibc 2.35 heap · differential
+fault analysis · SSRF & insecure deserialization · AWS offensive · analysis
+harnesses with ground-truth validation
 
 ---
 

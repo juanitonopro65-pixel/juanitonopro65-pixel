@@ -1,32 +1,38 @@
 <div align="center">
 
-# 👋 ¡Hola! Soy Juan · `ju4nxv`
+# 👋 Hi, I'm Juan · `ju5nxv`
 
-### 🛡️ Offensive Security · 🔬 Reverse Engineering · 🎯 CTF Player
+### 🛡️ Vulnerability Research · 🔬 Reverse Engineering · 💥 Binary Exploitation
 
 </div>
 
 <div align="center">
 
-| 📍 Ubicación | 🎯 Especialidad | 🔍 Enfoque |
+| 📍 Location | 🎯 Specialty | 🔍 Focus |
 |:---:|:---:|:---:|
-| **Colombia** | **Seguridad Ofensiva** | **Reversing & Exploit Analysis** |
+| **Colombia** | **Offensive Security** | **Reversing & Exploit Development** |
 
 </div>
 
 ---
 
-## 🐉 Sobre mí
+## 🐉 About me
 
-🔓 **Ethical Hacker** autodidacta · ⚫ **HackTheBox** (Insane) · 🐉 Fan de Rimuru
+Self-taught security researcher. I break binaries, **devirtualize obfuscated VMs**,
+and chain vulnerabilities from the initial bug all the way to RCE.
 
-Rompo binarios, **devirtualizo VMs ofuscadas** y encadeno vulnerabilidades desde la vuln inicial hasta el RCE. Cada reto que resuelvo lo **documento** — con la mitigación defensiva al lado, para poder explicarlo en pizarra.
+Beyond CTF, I hunt memory-corruption bugs in **real image decoders** and report
+them through **Trend Micro's Zero Day Initiative** under coordinated disclosure —
+**five cases currently in triage**, all embargoed until the vendors ship a fix.
+
+Everything I solve, I **document** — with the defensive mitigation next to the
+attack, so I can explain it on a whiteboard rather than just replay it.
 
 > *"Things are not as they appear."*
 
 ---
 
-## 🧰 Arsenal
+## 🧰 Toolkit
 
 ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -40,20 +46,33 @@ Rompo binarios, **devirtualizo VMs ofuscadas** y encadeno vulnerabilidades desde
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**Especialidades:** GDB scripting · Capstone/Unicorn/angr · MBA & VM devirtualization · glibc heap · SSRF/deserialización · Cloud/AWS offensive
+**Core skills:** GDB scripting (Python API) · Capstone / Unicorn / angr ·
+MBA & VM devirtualization · glibc 2.35 heap exploitation · SSRF & insecure
+deserialization · AWS offensive · fuzzing harnesses with ground-truth validation
 
 ---
 
-## ⚫ HackTheBox
+## 🔍 Vulnerability Research
 
-| Dominio | Nivel resuelto |
+| Area | Work |
 |---|---|
-| 🌐 **Web** | 🔴 Hard — path traversal → RCE |
-| ☁️ **Cloud / AWS** | 🔴 Hard — SSRF → IMDS → RCE |
-| 🔬 **Reverse Engineering** | ⚫ Insane — VM + MBA devirtualization |
-| 💥 **Binary Exploitation** | ⚫ Insane — VM sandbox escape |
+| 🖼️ **Image decoders** | 5 memory-corruption cases in triage at ZDI (IrfanView, GIMP) |
+| 🧪 **Method** | static triage with Capstone → Page Heap + `cdb` confirmation → minimal PoC with a byte-level diff |
+| 📏 **Rigor** | overflow boundaries confirmed by binary search, not estimated |
 
-📂 **[Mis writeups completos → HackTheBox-Writeups](https://github.com/juanitonopro65-pixel/HackTheBox-Writeups)** · *con Q&A de entrevista y mitigaciones*
+---
+
+## ⚫ HackTheBox — `ju5nxv`
+
+| Domain | Level solved |
+|---|---|
+| 💥 **Binary Exploitation** | ⚫ Insane — glibc 2.35 heap, no-leak, FSOP House of Apple 2 |
+| 🔬 **Reverse Engineering** | ⚫ Insane — VM devirtualization + Mixed Boolean Arithmetic |
+| 🔐 **Cryptography** | ⚫ Insane — Differential Fault Analysis on AES-128 |
+| 🌐 **Web** | ⚫ Insane — 7-step chain to RCE as root |
+| ☁️ **Cloud / AWS** | 🔴 Hard — SSRF → IMDS credentials → RCE |
+
+📂 **[Full writeups → HackTheBox-Writeups](https://github.com/juanitonopro65-pixel/HackTheBox-Writeups)** · *each one with defensive mitigations and interview-style Q&A*
 
 ---
 
@@ -71,8 +90,8 @@ Rompo binarios, **devirtualizo VMs ofuscadas** y encadeno vulnerabilidades desde
 
 <div align="center">
 
-*"El mejor exploit es el que entendés — no el que copiás."*
+*"The best exploit is the one you understand — not the one you copied."*
 
-🔒 Solo entornos autorizados · por el momento i need money my boy🔒
+🔒 Authorized environments only · Educational purposes 🔒
 
 </div>

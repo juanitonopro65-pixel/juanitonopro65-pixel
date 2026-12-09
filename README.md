@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Juan · `ju4nxv` / `ju5nxv`
 
-### 🛡️ Vulnerability Research · 🔬 Reverse Engineering · 💥 Local Privilege Escalation
+### 🛡️ Vulnerability Research · 🌐 WordPress Plugin Security · 🔬 Reverse Engineering
 
 </div>
 
@@ -10,7 +10,7 @@
 
 | 📍 Location | 🎯 Specialty | 🔍 Current focus |
 |:---:|:---:|:---:|
-| **Colombia** | **Offensive Security** | **GPU compute stack · ICS/SCADA · embedded firmware** |
+| **Colombia** | **Offensive Security** | **WordPress plugins · GPU drivers** |
 
 </div>
 
@@ -19,13 +19,17 @@
 ## 🐉 About me
 
 Self-taught security researcher. I take shipped software apart and report what I find
-through **coordinated disclosure** — Trend Micro's **Zero Day Initiative** and
-**Intigriti** (`ju4nxv`).
+through **coordinated disclosure** — Trend Micro's **Zero Day Initiative**, **Intigriti**
+(`ju4nxv`), vendor PSIRTs, and since late November the **WordPress bug bounty programmes**.
 
 What I actually do most days: pick a product, inventory every binary in it, and measure
 what each one trusts — the current directory, the environment, a search path with an empty
 element, a file someone else can write. Then prove it with a PoC small enough to read in
 one screen.
+
+Since late November most days look different: one WordPress plugin, read end to end for
+every path an anonymous visitor can reach, then a clean lab with only that plugin active,
+a PoC, and a video recorded headless — no report goes out that has not run.
 
 **The part I care about is the measurement, not the finding.** Most of my notes are
 *negatives*: a probe that printed nothing because the trace directory did not exist, an
@@ -38,16 +42,28 @@ a case where the answer is known before its silence means anything.
 
 ---
 
-## 📊 Where things stand (November 2026)
+## 📊 Where things stand (December 2026)
 
 | Programme | State |
 |---|---|
+| 🧩 **WordPress plugins** — two bug bounty programmes | **32 reports since 22 Nov** · **2 validated** (publication pending, one CVE already assigned) · first bounty approved · 8 awaiting a verdict · 18 duplicates · 4 rejected |
 | 🏆 **ZDI** | **9 cases open** under coordinated disclosure, embargoed until the vendors ship fixes · 2 closed without purchase |
-| 🎯 **Intigriti** | **5 reports filed** on a vendor's GPU software stack · 1 in triage · 3 closed as duplicates · 1 informative |
+| 🎯 **Intigriti** | **6 reports filed** on a vendor's GPU software stack · 1 in triage · 1 archived · 3 closed as duplicates · 1 informative |
+| 🛰️ **Vendor PSIRT** | **1 report under analysis** by a GPU kernel-driver vendor's security team since 23 Nov |
 
 I publish the scoreboard including the losses, because the duplicates taught me more than
 the open cases did:
 
+- **On a crowded programme, first beats thorough.** Most of my WordPress reports came back
+  as duplicates — one of them four minutes after I submitted it. A fresh bug class gets
+  mined by dozens of researchers within days; the minimal, fully proven report sent first
+  is the one that counts.
+- **A report in triage is not money.** A duplicate verdict can take more than eight hours to
+  arrive, so nothing is counted until it is validated.
+- **Read the programme's rules before the code.** Three of my first four reports to one
+  programme were rejected on rules I could have read first: an earlier *rejected* report
+  blocks yours, a minor impact for a logged-in user is out of scope, and a secret that only
+  falls if you know the exact second it was created is not an attack.
 - **ZDI buys by bug class, not by effort.** Two reports from the same engagement were
   closed the same week a third was kept — the difference was memory corruption and
   code execution versus a crash and a registry permission.
@@ -87,6 +103,7 @@ the four false-positive classes that cost me candidates before I encoded them.
 
 | Axis | What I look for |
 |---|---|
+| 🌐 **What an anonymous visitor can reach** | handlers a WordPress plugin registers for logged-out users, and data a public form stores that an admin screen prints later — proven in a clean lab with only that plugin active |
 | 📂 **Current directory** | privileged tools that load config, scripts or libraries from wherever you launched them — two files in a shared folder and you are inside the process |
 | 🌍 **Environment in privileged processes** | the platform tells a process when it is privileged and must stop trusting its environment; code that never asks hands that protection back |
 | 🧵 **Search paths** | a trailing `:` in `LD_LIBRARY_PATH` or `PATH` is an **empty element**, and an empty element is the current directory |
@@ -97,7 +114,8 @@ the four false-positive classes that cost me candidates before I encoded them.
 setuid and file-capability labs with mandatory controls · GDB scripting (Python API) ·
 Capstone / Unicorn / angr · Page Heap + `cdb` confirmation on Windows · AFL++ with ASAN and
 memory limits (the timeout does not protect you: a parser believed a length field and asked
-for 18 GB)
+for 18 GB) · disposable WordPress labs driven by WP-CLI · headless Chrome over the DevTools
+protocol for recorded PoCs
 
 ---
 
